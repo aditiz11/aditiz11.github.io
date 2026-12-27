@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditi Yerra | Cloud & DevOps Engineer</title>
+<meta name="claude:search" content="Aditi Yerra’s floral portfolio with three pages and showing cloud and DevOps projects and background.">
+<meta name="description" content="Aditi Yerra, Cloud and DevOps Engineer: AWS, Terraform, Docker, CI/CD and Python.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="flowers" aria-hidden="true"></div>
+<header>
+  <a class="name" href="#home">Aditi Yerra</a>
+  <nav aria-label="Pages"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About me</a></nav>
+  <p class="social"><a href="https://github.com/aditiz11">GitHub</a> <a href="https://www.linkedin.com/in/aditiy11">LinkedIn</a></p>
+  <div class="themes" aria-label="Colour theme"><button data-set="midnight" aria-label="Midnight"></button><button data-set="blush" aria-label="Blush"></button><button data-set="lavender" aria-label="Lavender"></button></div>
+</header>
+<main>
+<section id="home">
+<h1>Hi, I’m Aditi.</h1>
+<p class="role">Cloud &amp; DevOps Engineer</p>
+<p>I build applications, package them with Docker and deploy them on AWS.</p>
+<p>My everyday tools: AWS, Terraform, Docker, GitHub Actions and Python.</p>
+<p class="actions">
+  <a href="#projects">See my projects</a>
+  <a href="https://github.com/aditiz11">GitHub</a>
+  <a href="https://www.linkedin.com/in/aditiy11">LinkedIn</a>
+  <!-- RESUME: add resume.pdf, then remove these comment marks
+  <a href="resume.pdf" download>Resume</a> -->
+</p>
+</section>
+<section id="projects">
+<h1>Projects</h1>
+<p>Open a card to see how it works.</p>
+<details open name="project">
+<summary><b>Cloud Task Management Platform</b><span>A task management application, packaged and prepared to run on AWS.</span></summary>
+<p>The FastAPI application runs in a Docker container. GitHub Actions runs the tests and builds the image, which is published to Amazon ECR. Terraform defines the AWS setup, where ECS Fargate runs the container behind a load balancer and DynamoDB stores the data.</p>
+<ol class="flow"><li style="--i:0">Code</li><li style="--i:1">Tests</li><li style="--i:2">Docker image</li><li style="--i:3">Amazon ECR</li><li style="--i:4">ECS Fargate</li></ol>
+<p class="tools">Built with Python, FastAPI, Docker, GitHub Actions, Terraform and AWS.</p>
+<a href="https://github.com/aditiz11/docker-cicd-fastapi">View the code on GitHub</a>
+</details>
+<details name="project">
+<summary><b>AWS Serverless Task Manager</b><span>A task management API that runs without a server to maintain.</span></summary>
+<p>API Gateway receives each request and passes it to a Python function on AWS Lambda, which reads and writes tasks in DynamoDB. Unit tests check the code.</p>
+<ol class="flow"><li style="--i:0">Request</li><li style="--i:1">API Gateway</li><li style="--i:2">Lambda</li><li style="--i:3">DynamoDB</li></ol>
+<p class="tools">Built with Python, AWS Lambda, API Gateway and DynamoDB.</p>
+<a href="https://github.com/aditiz11/aws-serverless-task-manager">View the code on GitHub</a>
+</details>
+<details name="project">
+<summary><b>AWS Terraform Infrastructure</b><span>Cloud infrastructure created from code instead of by hand.</span></summary>
+<p>Terraform files describe the network (a VPC) and a virtual server (EC2), so the same setup can be created again whenever it is needed.</p>
+<ol class="flow"><li style="--i:0">Terraform files</li><li style="--i:1">VPC</li><li style="--i:2">EC2</li></ol>
+<p class="tools">Built with Terraform, AWS EC2 and VPC.</p>
+<a href="https://github.com/aditiz11/aws-terraform-infrastructure">View the code on GitHub</a>
+</details>
+<details name="project">
+<summary><b>AWS Linux Server Deployment</b><span>A website hosted on a Linux server in the cloud.</span></summary>
+<p>An Ubuntu server on AWS EC2 is set up with Nginx, which receives visitors’ requests and serves the site.</p>
+<ol class="flow"><li style="--i:0">Visitor</li><li style="--i:1">Nginx</li><li style="--i:2">Website</li></ol>
+<p class="tools">Built with AWS EC2, Ubuntu Linux and Nginx.</p>
+<a href="https://github.com/aditiz11/aws-linux-server-deployment">View the code on GitHub</a>
+</details>
+<details name="project">
+<summary><b>Smart Semantic Search</b><span>A search tool that looks for meaning, not only matching words.</span></summary>
+<p>It compares how similar the meaning of a query is to the stored information, so relevant results can appear even when the wording differs.</p>
+<ol class="flow"><li style="--i:0">Query</li><li style="--i:1">Compare meaning</li><li style="--i:2">Results</li></ol>
+<p class="tools">Built with Python and semantic similarity.</p>
+<a href="https://github.com/aditiz11/smart-semantic-search">View the code on GitHub</a>
+</details>
+</section>
+<section id="about">
+<h1>About me</h1>
+<p>I studied Information Technology at Terna Engineering College, University of Mumbai, and graduated with a CGPA of 8.82 out of 10.</p>
+<p>During my AI internship at Infosys Springboard, I built an engine that turns plain-language questions into database queries, along with the APIs that supply data to dashboards and reports.</p>
+<p>Today my focus is cloud and DevOps. I enjoy the part that comes after writing code: packaging it, testing it automatically and setting up the infrastructure it runs on.</p>
+<h2>What I work with</h2>
+<p>AWS, Terraform, Docker, Linux and CI/CD for infrastructure and delivery. Python, Java, SQL, FastAPI, React and Spring Boot for building applications.</p>
+<p class="actions"><a href="mailto:aditiyerra17@gmail.com">Say hello</a></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
