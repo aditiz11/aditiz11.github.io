@@ -1,34 +1,13 @@
-# Aditi Yerra — Cloud & DevOps Portfolio
+# Aditi Yerra — Professional Portfolio
 
-A lightweight, static portfolio built with plain HTML and CSS. No framework, build step, backend, database, analytics, or paid API is required.
-
-## Before publishing
-
-Update these two placeholders in `index.html`:
-- `YOUR_EMAIL@example.com`
-- `YOUR-LINKEDIN-HANDLE`
-
-Review the project descriptions and repository URLs against the final public repositories. In particular, keep the Cloud Task Management Platform wording accurate to the work actually completed; the site explicitly avoids claiming that a production AWS service is currently running.
-
-Optional: add a PDF resume and a link to it after the resume is finalised.
-
-## Publish with GitHub Pages
-
-1. Create a **public** repository named `aditiz11.github.io` under the GitHub account `aditiz11`.
-2. Upload `index.html`, `styles.css`, and this README to the repository root.
-3. Open **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After GitHub finishes deploying, visit `https://aditiz11.github.io`.
-
-GitHub Pages is free for public repositories on GitHub Free. The site is static and does not need an always-on server. GitHub documents a 1 GB published-site limit and a soft 100 GB/month bandwidth limit, far beyond what this small portfolio should need.
-
-## Keep it credible
-
-- Do not add metrics unless they can be verified in the repository or test output.
-- Keep project status explicit: completed, in progress, or archived.
-- Keep the resume, LinkedIn profile and portfolio dates consistent.
-- Check every repository link before sharing the website with recruiters.
+Responsive static portfolio built with HTML, CSS and a small JavaScript file.
 
 ## Files
+- `index.html` — Home, Projects and About sections
+- `styles.css` — Responsive layout and theme styling
+- `script.js` — Page navigation, theme selection and decorative details
 
-- `index.html` — content and page structure
-- `styles.css` — responsive visual design
+## Publish on GitHub Pages
+Upload this folder as `professional/` in the root of `aditiz11.github.io`. Keep the repository root `index.html` untouched.
+
+The site will be available at `https://aditiz11.github.io/professional/`. No build step or backend is required.
